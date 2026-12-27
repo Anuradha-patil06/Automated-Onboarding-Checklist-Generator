@@ -1,178 +1,141 @@
-Automated Onboarding Checklist Generator
+# 🚀 Automated Onboarding Checklist Generator
 
-Problem Statement
+A web-based application designed to simplify the employee onboarding process by generating role-based onboarding checklists and helping manage onboarding tasks efficiently.
 
-The Automated Onboarding Checklist Generator creates onboarding checklists based on an employee's selected role and department. It also helps users track and manage onboarding progress.
+## 📌 Project Overview
 
-Assigned Feature Set
+The Automated Onboarding Checklist Generator helps organizations organize employee onboarding activities. Users can select an employee role and generate a suitable checklist containing the tasks required during the onboarding process.
 
-Feature Set C
+The application provides task management features to edit, delete, and track the completion of onboarding tasks.
 
-Role and department selection
+## ✨ Key Features
 
-Automatic checklist generation
+- **Role Selection:** Select an employee role for onboarding.
+- **Automated Checklist Generation:** Generate onboarding tasks based on the selected role.
+- **Task Management:** Manage onboarding checklist tasks.
+- **Edit Tasks:** Modify existing onboarding tasks.
+- **Delete Tasks:** Remove unwanted tasks using the Delete button.
+- **Task Completion:** Mark onboarding tasks as completed.
+- **User-Friendly Interface:** Simple and easy-to-use interface.
 
-Display tasks
+## 🆕 Latest Updates
 
-Progress dashboard
+The following improvements have been added:
 
-Edit checklist
+- Added a Delete Task button to remove unwanted tasks.
+- Added task editing functionality.
+- Improved task completion functionality.
+- Improved role selection and checklist management.
+- Organized project files into separate frontend and backend folders.
+- Added screenshots to demonstrate application functionality.
 
-Features Implemented
+## 🛠️ Technologies Used
 
-Role and department selection
+| Technology | Purpose |
+|---|---|
+| HTML | Web page structure |
+| CSS | Styling and layout |
+| JavaScript | Frontend functionality |
+| Node.js | Backend runtime |
+| Express.js | Backend framework |
+| MongoDB | Database |
 
-Automatic onboarding task generation
+## 📂 Project Structure
 
-Display of generated tasks
+```text
+Automated-Onboarding/
+│
+├── backend/
+│   ├── config/
+│   ├── data/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   ├── server.js
+│   └── package.json
+│
+├── frontend/
+│   ├── index.html
+│   ├── progress.html
+│   ├── progress.js
+│   └── script.js
+│
+├── screenshots/
+│   ├── edited-task.png
+│   ├── progess_dashboard.png
+│   ├── role-selection.png
+│   └── task_completion.png
+│
+└── README.md
+```
 
-Mark tasks as completed or incomplete
+## ⚙️ Installation and Setup
 
-Total, completed, and remaining task counts
+### 1. Clone the Repository
 
-Progress percentage and visual progress bar
+```bash
+git clone https://github.com/Anuradha-patil06/Automated-Onboarding-Checklist-Generator.git
+```
 
-Editing task titles
+### 2. Open the Project Folder
 
-MongoDB Atlas data storage
+```bash
+cd Automated-Onboarding-Checklist-Generator
+```
 
-REST API integration
+### 3. Install Backend Dependencies
 
-Technologies Used
-
-Frontend: HTML, CSS, JavaScript
-
-Backend: Node.js, Express.js
-
-Database: MongoDB Atlas, Mongoose
-
-Tools: Visual Studio Code, Postman, Git, GitHub
-
-AI Tools Used
-
-ChatGPT was used as a learning and development assistant for project planning, understanding concepts, coding, debugging, UI improvement, testing guidance, and documentation.
-
-All AI-assisted code was reviewed, tested, and understood before implementation.
-
-Important AI Prompts / AI Usage
-
-Explain how to build an onboarding checklist generator using Node.js, Express.js, and MongoDB.
-
-Create an API for generating tasks based on role and department.
-
-Help connect Node.js with MongoDB Atlas.
-
-Help debug backend and API errors.
-
-Create a professional frontend interface.
-
-Add a progress dashboard.
-
-Add task completion and task editing functionality.
-
-Explain how to test APIs using Postman.
-
-Help prepare project documentation.
-
-Instructions to Run the Project
-
-1. Install Dependencies
-
-Open the terminal:
-
+```bash
 cd backend
 npm install
+```
 
-2. Configure Environment Variables
+### 4. Configure Environment Variables
 
-Create a .env file inside the backend folder:
+Create a `.env` file inside the backend folder using `.env.example` as a reference.
 
-MONGODB_URI=your_mongodb_connection_string
+Add the required configuration values, such as your MongoDB connection string.
 
-Do not upload the .env file or expose your database password.
+Do not upload your actual `.env` file or credentials to GitHub.
 
-3. Start the Backend
+### 5. Start the Backend
 
-npm run dev
+Run the start script configured in `backend/package.json`.
 
-The server runs at:
+### 6. Run the Frontend
 
-http://localhost:5000
+Open `frontend/index.html` in your browser or use a local development server.
 
-4. Open the Frontend
+## 📸 Project Screenshots
 
-Open frontend/index.html in a browser. Select a role and department, then click Generate Checklist.
+### 1. Role Selection
 
-API Endpoints
+![Role Selection](screenshots/role-selection.png)
 
-Method
+### 2. Task Editing
 
-Endpoint
+![Task Editing](screenshots/edited-task.png)
 
-Purpose
+### 3. Task Completion
 
-POST
+![Task Completion](screenshots/task_completion.png)
 
-/api/checklist/generate
+### 4. Progress Dashboard
 
-Generate a checklist
+![Progress Dashboard](screenshots/progess_dashboard.png)
 
-GET
+## 🔮 Future Enhancements
 
-/api/checklist
+- Employee login and authentication.
+- HR administration features.
+- Email notifications and reminders.
+- Improved onboarding reports.
+- Additional task management features.
 
-Get all checklists
+## 👩‍💻 Developer
 
-PUT
+Developed as a web development project to simplify and improve the employee onboarding process.
 
-/api/checklist/:checklistId/task/:taskId
+**GitHub Repository:**
 
-Update task completion
-
-GET
-
-/api/checklist/:checklistId/progress
-
-Get checklist progress
-
-PUT
-
-/api/checklist/:checklistId/task/:taskId/edit
-
-Edit a task title
-
-Project Structure
-
-Automated-Onboarding
-├── backend
-│   ├── config/db.js
-│   ├── models/Checklist.js
-│   ├── routes/checklistRoutes.js
-│   ├── .env
-│   ├── package.json
-│   └── server.js
-└── frontend
-    ├── index.html
-    ├── script.js
-    ├── progress.html
-    └── progress.js
-
-Screenshots of Working Project
-role-selection
-<img width="359" height="334" alt="role-selection" src="https://github.com/user-attachments/assets/f1e156a8-6047-4cd5-9356-37bf0830ae69" />
-
-Progress Dashboard
-<img width="384" height="437" alt="progress-dashboard" src="https://github.com/user-attachments/assets/722a2855-a803-4019-bb52-f0e138f033ce" />
-
-Task Completion
-<img width="390" height="446" alt="task-completion" src="https://github.com/user-attachments/assets/f91f2213-17b1-4f84-af12-47c62ad0958d" />
-
-
-Edited Task
-
-<img width="832" height="457" alt="edited-task" src="https://github.com/user-attachments/assets/1de21989-2620-4eab-a86c-227f5047ec32" />
-
-Conclusion
-
-This project simplifies employee onboarding by generating role-based checklists and providing a dashboard to monitor and manage onboarding progress.
-
+https://github.com/Anuradha-patil06/Automated-Onboarding-Checklist-Generator
